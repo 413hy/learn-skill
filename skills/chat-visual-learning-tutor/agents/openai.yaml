@@ -1,0 +1,13 @@
+interface:
+  display_name: 对话式可视化学习导师
+  short_description: 从知识地图到真实源码，用大白话逐层深入，随时追问和返回主线。
+  default_prompt: 使用 $chat-visual-learning-tutor 带我学习我给出的主题，先建立整体地图，再随我的问题深入机制和源码。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
